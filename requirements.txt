@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-core
+openai
+pymupdf
+pandas
+openpyxl
+pillow
+python-dotenv
+pydantic
